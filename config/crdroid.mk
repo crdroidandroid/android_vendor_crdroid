@@ -37,4 +37,5 @@ PRODUCT_PACKAGES += \
     GameSpace \
     MatLog \
     OmniJaws \
+    OmniStyle \
     Sandbox

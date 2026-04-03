@@ -40,4 +40,5 @@ PRODUCT_PACKAGES += \
     MatLog \
     OmniJaws \
     OmniStyle \
-    Sandbox
+    Sandbox \
+    ThemeStore

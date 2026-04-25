@@ -36,4 +36,5 @@ PRODUCT_PACKAGES += \
     BatteryStatsViewer \
     GameSpace \
     MatLog \
-    OmniJaws
+    OmniJaws \
+    Sandbox

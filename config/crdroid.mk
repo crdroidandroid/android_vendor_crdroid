@@ -56,7 +56,7 @@ PRODUCT_PACKAGES += \
     MatLog
 
 # Enable kernel buffer for Matlog
-PRODUCT_SYSTEM_PROPERTIES += \
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.logd.kernel=true
 endif
 

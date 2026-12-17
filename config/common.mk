@@ -307,3 +307,8 @@ include vendor/lineage/config/version.mk
 
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
 -include vendor/lineage/config/partner_gms.mk
+# Integrar microG en CustDroid
+WITH_GMS := true
+GMS_MAKEFILE := gms_minimal.mk
+$(call inherit-product-if-exists, vendor/partner_gms/products/gms.mk)
+

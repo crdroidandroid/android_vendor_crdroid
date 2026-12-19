@@ -43,13 +43,13 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
 # Extra packages
 PRODUCT_PACKAGES += \
     AxSandbox \
-    AxThemeStore \
     BatteryStatsViewer \
     GameSpace \
     LMOFreeform \
     LMOFreeformSidebar \
     OmniJaws \
-    OmniStyle
+    OmniStyle \
+    ThemeStore
 
 ifneq ($(TARGET_DISABLE_MATLOG),true)
 PRODUCT_PACKAGES += \
